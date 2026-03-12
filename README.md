@@ -43,7 +43,6 @@ Pour simplifier la modélisation, j'ai posé les hypothèses suivantes:
 - Les Prédateurs ne mange que les Proies
 - Les événements naturels (catastrophes, saisons) sont ignorés
 
-#
 
 # Résultats
 
