@@ -74,7 +74,6 @@ Limites de ce modèle:
 
 \- Les événements naturels (catastrophes, saisons) sont ignorés
 
-#
 
 # Références
 
